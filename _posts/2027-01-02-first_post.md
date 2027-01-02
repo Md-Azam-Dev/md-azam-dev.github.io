@@ -10,8 +10,8 @@ For more details you can go to the blog site on github --> https://github.com/Md
 And you can also take a look at the github repo (you can also get the model here)--> https://github.com/Md-Azam-Dev/Bear-Classifier    
 
 or take a look at these : -\
--[Notebook_1](../assets/use-of-bearclassifier.ipynb)   
--[Notebook_2](../assets/web-application-for-bear-classifier.ipynb)    
+-[Notebook_1](https://github.com/Md-Azam-Dev/md-azam-dev.github.io/blob/master/assets/use-of-bearclassifier.ipynb)   
+-[Notebook_2](https://github.com/Md-Azam-Dev/md-azam-dev.github.io/blob/master/assets/web-application-for-bear-classifier.ipynb)    
 
 For more related content : -  
 My kaggle account : https://www.kaggle.com/mdazamdev  
