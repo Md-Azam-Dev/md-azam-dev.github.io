@@ -17,4 +17,4 @@ For more related content : -
 My kaggle account : https://www.kaggle.com/mdazamdev  
 My Github account : https://github.com/Md-Azam-Dev  
 
-![Bear](/images/1c3d3861-ddcc-4adf-8904-ffa4783a09cc.jpg)
+![Bear](https://github.com/Md-Azam-Dev/md-azam-dev.github.…1c3d3861-ddcc-4adf-8904-ffa4783a09cc.jpg?raw=true)
