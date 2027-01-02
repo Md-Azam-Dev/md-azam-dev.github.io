@@ -6,8 +6,8 @@ using fastai ,one of them was a BearClassifier.This classifier classifies the ph
 of a bear into black,teddy and grizzy.On new year I learnt many things and I think that I
 started my new year with a good thing and I hope you have done something same....!
 
-For more details you can go to the blog site on github --> https://github.com/Md-Azam-Dev/md-azam-dev.github.io  
-and you can also take a look at the github repo (you can also get the model here)--> https://github.com/Md-Azam-Dev/Bear-Classifier  
+For more details you can go to the blog site on github --> https://github.com/Md-Azam-Dev/md-azam-dev.github.io    
+And you can also take a look at the github repo (you can also get the model here)--> https://github.com/Md-Azam-Dev/Bear-Classifier    
 
 or take a look at these : -\
 -[Notebook_1](../assets/use-of-bearclassifier.ipynb)   
